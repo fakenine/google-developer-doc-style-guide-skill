@@ -1,0 +1,337 @@
+# Word List and Product Names
+
+## Table of contents
+- [Word list (A-Z)](#word-list-a-z)
+- [Product names](#product-names)
+- [Text-formatting summary](#text-formatting-summary)
+
+## Word list (A-Z)
+Source: https://developers.google.com/style/word-list
+
+Alphabetical. Each entry: **term** — guidance (one line each, terse).
+
+Note: this section was compiled from automated extraction of a very long reference page. Coverage is strong for A-P and R-Z; Q, X, and Y have little to no confirmed source material (noted inline below) because the source page could not be reliably retrieved for those letters. Treat this as a solid but not exhaustive lookup table, and check the live page for anything not listed here.
+
+- **+ (plus sign)** — OK to use with numbers in text (e.g. "300+ attributes"), except in formal contexts.
+- **& (ampersand)** — Don't use instead of "and" in headings, text, navigation, or TOCs. OK in UI element names/code.
+- **2-Step Verification** — Initial caps for Google's specific product; lowercase for generic references.
+- **a and an** — Use "a" before consonant sounds regardless of the starting letter.
+- **A/B testing** — Capitalize, use slash notation.
+- **abnormal** — Don't use to refer to a person. OK for a computer system condition.
+- **abort** — Avoid in general usage; use "stop", "exit", "cancel", or "end".
+- **about versus on** — Use "about" (not "on") in cross-references describing what a link targets.
+- **above** — Don't use for version ranges, document positions, or UI positions. OK in non-directional contexts ("above average").
+- **access (verb)** — Avoid when possible; use friendlier words like "see", "edit", "find", "use", "view".
+- **access token** — Lowercase except at sentence/heading start.
+- **account name** — Don't use; use "username".
+- **actionable** — Avoid unless clearest phrasing; replace with "that you can act on" or "useful".
+- **action bar** — In Android docs, don't use; use "app bar".
+- **ad tech** — Write out "advertising technology (ad tech)" on first mention. Not "adtech" or "ad-tech".
+- **address bar** — Use for the URL bar / combined URL+search box. Don't use "omnibox".
+- **ad hoc** — OK in database/analytics contexts. Don't hyphenate or italicize.
+- **admin** — Write out "administrator" unless it's a UI label. OK as "admin" in Android docs.
+- **administrator** — In Android docs, don't use; use "admin".
+- **agnostic** — Don't use; use a precise term like "platform-independent".
+- **AI** — OK to use without spelling out "artificial intelligence".
+- **aka** — Don't use; write out "also known as" or use parentheses/"or".
+- **allowlist (verb)** — Don't use as a verb; rewrite for clarity. OK as a noun.
+- **allows you to** — Don't use; use "lets you".
+- **alpha** — Lowercase except as part of a product name.
+- **America, American** — Use only for the Americas/American continent, not for the US.
+- **AM, PM** — All caps, no periods, space before (e.g. "9:00 AM").
+- **Android** — Capitalize when referring to the OS.
+- **Android-powered device** — Use this, not "Android device".
+- **and so on** — Avoid whenever possible.
+- **anti-pattern** — Avoid, especially as a standalone heading; use a specific, broadly understood term.
+- **API** — Use for web API or language-specific API; don't use for a method or class.
+- **API Console, developer console** — Don't use; refer to Google APIs Explorer or Google Cloud console.
+- **API key** — Not "developer key" or "dev key".
+- **APIs Explorer** — Not "API explorer" or other variants.
+- **app** — Use instead of "application" for end-user programs (mobile/web); use "application" in enterprise contexts.
+- **appendix** — Plural is "appendixes", not "appendices".
+- **as** — If you mean "because", use "because"; "as" is ambiguous.
+- **as of this writing** — Avoid; phrase is implied and can prematurely disclose strategy.
+- **authentication and authorization** — Use "authenticated" only for users; "authorized" only for requests.
+- **authN, authZ** — Don't use; use "authentication"/"authorization".
+- **autohealing** — Not "auto-healing".
+- **autopopulate** — Not "auto populate"/"auto-populate".
+- **autoscaling** — Not "auto-scaling".
+- **autoupdate** — Don't use; use "automatically update".
+- **backend** — Not "back-end" or "back end".
+- **bare metal** — Lowercase except at sentence start; hyphenate as compound modifier.
+- **below** — Don't use for version ranges, document positions, or UI positions. OK in "below average".
+- **best effort** — Avoid; use more specific wording.
+- **beta** — Lowercase except as part of a product name.
+- **between versus among** — "Between" for distinct things; "among" for groups/non-distinct things.
+- **big-endian** — Hyphenate; lowercase except at sentence/heading start.
+- **black-box** — Avoid for monitoring/testing; use "synthetic monitoring" or "opaque-box testing".
+- **blacklist, black list, black-list** — Don't use; use "denylist", "excludelist", or "blocklist".
+- **blast radius** — Don't use; use a precise term like "affected area".
+- **boolean** — Code font + exact case for the programming keyword; lowercase for the abstract data type.
+- **button** — In UI, a link isn't a button. "Press" for mechanical buttons, "tap" for others.
+- **can** — Use to convey permission, ability, optional action, or a possible outcome.
+- **cell phone, cellphone** — Don't use; use "mobile phone"/"mobile device". OK to use "phone" when clear.
+- **checkbox** — Not "check box".
+- **check** — Don't use for marking a checkbox; use "select".
+- **choose** — OK generically; for UI elements use "select".
+- **CLI** — Don't use generically; name the specific CLI (e.g. "Google Cloud CLI").
+- **click** — For desktop/mouse. Don't say "click on". Hyphenate "right-click", "double-click".
+- **click here** — Don't use; write descriptive link text.
+- **client** — Short for "client app" in REST/RPC docs. Don't abbreviate "client library"; use "library".
+- **Cloud** — Don't use as short for Google Cloud.
+- **Cloud console** — Don't use; use full "Google Cloud console".
+- **codebase** — Not "code base".
+- **colocate** — Not "co-locate" or "colo".
+- **comprise** — Don't use; use "consist of", "contain", or "include".
+- **config** — Avoid; spell out "configuration" or use the verbatim code name.
+- **could** — Avoid; use "can" where possible.
+- **cross-site request forgery** — Lowercase except at sentence/heading start.
+- **currently** — Avoid; implied and can prematurely disclose strategy.
+- **dashboard** — Don't use for Google Cloud console; lowercase unless part of a product name.
+- **data** — Treat as singular ("the data is") and as a mass noun ("less data", not "fewer data").
+- **data center** — Not "datacenter".
+- **deprecate** — Means "recommend against use", typically warning it will become unavailable.
+- **deselect** — Don't use for clearing a checkbox; use "clear".
+- **directory, folder** — "Directory" in command-line context, "folder" in GUI context.
+- **disable** — Don't use for broken items; use "inactive", "unavailable", "deactivate", "turn off", "deselect".
+- **dialog** — Use for the UI element; "dialogue" only for verbal interaction between people.
+- **drag** — Use "drag", not "click and drag" or "drag and drop"; OK "drag-and-drop" as adjective.
+- **drop-down** — Omit from "drop-down list" unless needed for clarity; don't use as a standalone noun.
+- **earlier** — Use for version ranges, not "lower".
+- **easy, easily** — Usually eliminate; what's easy for you might not be for others.
+- **ecommerce** — Not "e-commerce".
+- **e.g.** — Don't use; use "for example" or "such as".
+- **egress** — Lowercase for the networking term.
+- **email** — Not "e-mail", "Email", "E-mail". Don't use as a verb; use "send email" etc.
+- **enable** — Use the precise term for a user action or UI state.
+- **endpoint** — Not "end point".
+- **enter** — Use for a user entering text.
+- **etc.** — Avoid wherever possible.
+- **eventually** — Avoid in timeless documentation; can become outdated.
+- **execute** — Prefer the simpler "run" when it means the same thing.
+- **exploit** — Don't use to mean "use"; reserve for security vulnerabilities.
+- **fail over (verb), failover (noun/adjective)** — Use the appropriate form.
+- **filename** — Not "file name".
+- **file system** — Not "filesystem".
+- **fill in; fill out** — "Fill in" individual fields; "fill out" an entire form.
+- **firewalls** — Don't use in Compute Engine/networking docs; use "firewall rules".
+- **foo** — Avoid; use a clearer, more meaningful placeholder.
+- **for example** — Follow with a comma.
+- **for instance** — Don't use (confusable with the noun "instance"); use "for example" or "like".
+- **frontend** — Not "front-end" or "front end".
+- **functionality** — Use with caution; often "capabilities" or "features" is better.
+- **future, in the future** — Avoid in timeless documentation.
+- **gender-neutral he, him, or his** — Don't use; use singular "they". Don't use "he/she".
+- **generative AI** — Spell out "generative"; sentence case; not "gen AI"/"Gen AI".
+- **Google, Googling** — Don't use as a verb; use "search with Google".
+- **Google Cloud** — Not "GCP", "Cloud Platform", or "Cloud".
+- **Google Cloud console** — OK to shorten to "the console" after first use on a page.
+- **grandfathered** — Don't use; use "legacy", "exempt", or "made an exception".
+- **gray-box, grey-box** — Avoid for testing; describe exactly what the testing does.
+- **grayed-out, greyed-out** — Don't use; use "unavailable".
+- **guys, you guys** — Use non-gendered language like "everyone" or "folks".
+- **hardcode (verb), hardcoded (adjective)** — Don't hyphenate.
+- **he, him, his** — Don't use as a gender-neutral pronoun; use only for a known individual.
+- **healthcare** — Not "health care" or "health-care".
+- **high availability (noun), high-availability (adjective)**
+- **higher** — Don't use for version ranges; use "later" (except Android docs, which use "higher").
+- **hit** — Don't use as a synonym for "click", "press", or "type".
+- **hostname** — Not "host name".
+- **hover** — Don't use; use "hold the pointer over".
+- **HTTPS** — Not "HTTPs".
+- **IaaS** — Write out "infrastructure as a service (IaaS)" on first mention.
+- **IAM** — Spell out "Identity and Access Management (IAM)" on first use.
+- **ID** — Not "Id" or "id" (except in string literals/enums).
+- **i.e.** — Don't use; use "that is".
+- **image** — Add context ("disk image", "container image"); doesn't localize well alone.
+- **impact** — Use only as a noun; use "affect" as the verb.
+- **in order to** — Avoid; use "to" instead unless needed for clarity.
+- **inline** — One word as an adjective.
+- **internet** — Lowercase except at sentence/heading start.
+- **IoT** — OK for "Internet of Things" (note lowercase "o").
+- **jank, janky** — Use only for a graphics glitch from data loss/inadequate refresh.
+- **just** — Avoid; usually filler.
+- **key-value pair** — Use instead of "key/value pair" or "key value pair".
+- **kill** — Avoid when possible; use "stop", "exit", "cancel", "end".
+- **later** — Use for version ranges, not "higher".
+- **latest** — Avoid in timeless documentation; give a reference point if used.
+- **learnings** — Don't use; use "knowledge" or "things that you learned".
+- **legacy** — Use a more precise term if possible; define if used.
+- **let's** — Avoid if at all possible.
+- **leverage** — Avoid when it means "use"; use "use", "build on", "take advantage of".
+- **lifecycle** — Not "life cycle" or "life-cycle".
+- **like** — OK for comparisons or introducing examples.
+- **livestream** — Not "live stream".
+- **load balancing (noun), load-balancing (adjective)**
+- **login (noun/adjective), log in (verb)** — For the verb, "sign in" is generally better.
+- **long-running operation** — Not "long running operation"; OK to abbreviate "LRO".
+- **lower** — Don't use for version ranges; use "earlier" (Android docs use "lower").
+- **man-in-the-middle (MITM)** — Avoid gendered term; use "on-path attacker" or "person-in-the-middle (PITM)".
+- **master** — Use with caution, never with "slave"; use "primary", "main", "parent", "controller".
+- **may** — Reserve for policy/legal; use "can" or "might" for possibility.
+- **microservices** — Not "Microservices" or "micro-services".
+- **might** — Use for possibility or an uncertain outcome.
+- **mobile** — Don't use as a standalone noun; use "mobile phone"/"mobile device".
+- **mobile data** — Use instead of "cellular data".
+- **mobile network** — Use instead of "cellular network".
+- **must** — Use for a required action/state (or write "you need to").
+- **N/A** — Spell out "not available"/"not applicable" on first reference; not "NA".
+- **name server** — Not "nameserver".
+- **namespace** — Not "name space".
+- **native** — Avoid for people; for software use a precise term like "built-in".
+- **navigation bar** — Don't use for "navigation menu".
+- **neither** — "Neither A nor B", not "neither A or B".
+- **network IP address** — Don't use; use "internal IP address".
+- **new, newer** — Avoid in timeless documentation; can become outdated.
+- **ninja** — Don't use for people; use "expert".
+- **nonce** — Define on first use; avoid in end-user documentation (has a slang secondary meaning).
+- **NoOps** — Don't use; say "fully managed".
+- **NoSQL** — Not "No-SQL" or "No SQL".
+- **notification drawer** — Don't hyphenate; lowercase except at sentence start.
+- **now** — Avoid when describing product features; the word is implied.
+- **nuke** — Don't use; use "remove".
+- **OAuth 2.0** — Not "OAuth 2", "OAuth2", or "Oauth".
+- **off-the-shelf** — Use "ready-made", "prebuilt", "standard", or "default".
+- **old, older** — Don't use for previous versions; use "earlier" with a version number.
+- **omnibox** — Don't use; use "address bar".
+- **once** — Use "after" if that's what you mean.
+- **on-premises** — Hyphenate; not "on prem", "on premise", "on-premise".
+- **OS** — Acceptable shorthand for "operating system".
+- **PaaS** — Write out "platform as a service (PaaS)" on first mention.
+- **page** — Use for a whole web page or console sub-page.
+- **parameter** — In API docs, usually short for "query parameter".
+- **parent-child** — Not "parent – child" or "parent—child".
+- **path** — Avoid "filepath", "file path", "pathname", "path name".
+- **per** — Use for rates instead of a slash; avoid otherwise.
+- **performant** — Avoid; use a precise term like "accurate" or "efficient".
+- **persist** — Don't use as a transitive verb; avoid in passive voice.
+- **persistent disk** — Not "PD"; lowercase except at sentence start.
+- **personally identifiable information (PII)** — Some agencies use "personally identifying information".
+- **plain text** — Use "plaintext" only in cryptography contexts.
+- **please** — Don't use in the normal course of explaining how to use a product, even for a difficult task.
+- **plugin (noun), plug-in (adjective), plug in (verb)**
+- **POJO** — For non-Java audiences, use "simple object".
+- **PoP** — Acronym for "point of presence", not "POP".
+- **point to** — Refer to pointing the mouse pointer, without implying a wait for a UI reaction.
+- **pop-up, popup** — Don't use; use "dialog" for information windows, "menu" for context menus.
+- **populate** — OK for tables/data; use "fill in" for people completing forms.
+- **port** — Use "listen on", not "listen to".
+- **possible** — Don't use to mean "you can"/"you can't".
+- **PostgreSQL** — Match the UI if it uses "Postgres"; otherwise don't abbreviate.
+- **postmortem** — Avoid generally; use "retrospective" or "blameless postmortem" in DevOps contexts.
+- **practitioner** — Avoid without supporting context defining the specific role.
+- **prebuilt** — Not "pre-built".
+- **preemptible** — Not "pre-emptible" or "pre-emptive".
+- **pre-existing** — Not "preexisting".
+- **preferred pronouns** — Use "pronouns" instead.
+- **pre-shared key** — Not "preshared key".
+- **presently, at present** — Avoid; implied and can prematurely disclose strategy.
+- (Q: source page could not be reliably retrieved for this letter; verify at https://developers.google.com/style/word-list)
+- **RDP** — Don't use as a verb; use "connect using RDP" (or just "connect" if RDP is clear from context).
+- **regex** — Don't use; use "regular expression".
+- **Representational State Transfer** — Don't use; the acronym expansion is meaningless to most readers — just say "REST".
+- **review** — Use "read" if you mean "read for the first time"; "review" is fine for critical reading (e.g. "code review").
+- **run book** — Use "runbook" instead.
+- **run time** — Use "runtime" instead.
+- **sandbox** — OK for an isolated testing environment; one word.
+- **schema** — Plural "schemas" unless there's a domain-specific reason for "schemata".
+- **screen shot, screensnap** — Use "screenshot"; don't use as a verb, use "take a screenshot".
+- **screenshot** — Not "screen shot" or "screen-shot".
+- **service account** — Lowercase except at sentence/heading start.
+- **setup (noun), set up (verb)**
+- **SHA1** — Use "SHA-1", except in string literals/enums and hyphenated phrases like "HAS-SHA1".
+- **she** — Don't use as a generic pronoun; use singular "they", or "he or she". Don't use "he/she" or "(s)he".
+- **should** — Use for a recommended action/best practice, not an absolute requirement.
+- **sign in** — Preferred over "login"/"log in" as the verb for authentication.
+- **sign into** — Don't use; use "sign in to".
+- **sign on, sign-on** — Don't use standalone; the hyphenated form is only for "single sign-on".
+- **signin** — Don't use; use "sign-in" (noun/adjective) or "sign in" (verb).
+- **signout** — Don't use; use "sign-out" (noun/adjective) or "sign out" (verb).
+- **simple, simply** — Avoid in a procedure (e.g. "It's that simple") unless the procedure truly is extraordinarily simple.
+- **since** — If you mean "because", use "because"; "since" is ambiguous (can imply passage of time).
+- **singlemost** — Use "single most" instead.
+- **slave** — Don't use with "master"; use "replica" or a context-specific term.
+- **smartphone** — Don't use; use "mobile phone" or "phone".
+- **ssh'ing** — Avoid; use "connect/connecting via SSH" or "use/using SSH to connect/forward/tunnel/log in".
+- **standalone** — One word.
+- **static IP address** — Don't use for a static external IP address; use "static external IP address".
+- **stylesheet** — Use "style sheet" (two words); this is the official W3C spelling.
+- **sub-class** — Use "subclass" instead (noun or verb).
+- **subcommand** — Use "sub-command" instead.
+- **subdomain** — Not "sub-domain" or "sub domain".
+- **sub-tree** — Use "subtree" instead.
+- **such as** — Use to introduce examples.
+- **synch** — Use "sync" instead.
+- **tab** — When referring to sub-pages of the API Console, use "page" instead of "tab".
+- **tablename** — Two words: "table name"; set specific table names in code font.
+- **tablet** — OK to use; if you don't know whether it's a tablet or a phone, use "device".
+- **tag** — HTML 4 elements are often called "tags", but modern HTML/XML officially calls them "elements".
+- **tap & hold, tap and hold** — Don't use; use "touch & hold" (not "touch and hold").
+- **target (verb)** — Avoid, especially for people (has aggressive connotations); use "intended for", "looking for", "focused on", etc. OK as an adjective ("target audience").
+- **terminate** — Don't use; use "stop", "exit", "cancel", or "end".
+- **textbox** — In GCP docs, don't use; use "field".
+- **third-party** — Hyphenate as an adjective.
+- **time frame** — Use "timeframe" (no space); or avoid with "period", "schedule", "deadline", "when".
+- **time stamp** — Use "timestamp" instead.
+- **timeout (noun), time out (verb)**
+- **timestamp** — One word.
+- **touch** — Don't use; use "tap" (but "touch & hold" is OK).
+- **touch & hold** — In Android docs, use instead of "long press".
+- **touch and hold** — Use "touch & hold" instead.
+- **touch screen** — Use "touchscreen" instead.
+- **toward** — Use instead of "towards" (American English).
+- **transcompile** — Use "transpile" instead.
+- **trust, source of truth** — Define what's authoritative when using this term.
+- **TTL** — Expand as "time to live (TTL)" on first use.
+- **turn on** — In GCP docs, don't use; use "enable".
+- **typically** — Use for what's usual/expected; don't start a sentence with it (ambiguous meaning).
+- **UI** — Write out "user interface" on first mention.
+- **uncheck** — Don't use for clearing a checkbox; use "clear".
+- **unselect** — Don't use; use "clear" for checkboxes, "deselect" for other UI elements.
+- **URL** — All caps; plural "URLs"; use "a URL" (not "an URL").
+- **US** — Use for the United States instead of "America"/"American".
+- **user name** — Use "username" instead.
+- **userbase** — Use "user base" instead.
+- **username** — Preferred over "account name".
+- **virtual machine (VM) instance** — Standard term for Compute Engine machines.
+- **voila** — Don't use.
+- **vs.** — Don't use as an abbreviation for "versus"; spell out "versus".
+- **walk-through** — Use "walkthrough" instead.
+- **web interface** — Use when there's no more specific term for a browser-based interface.
+- **web site** — Use "website" (lowercase w) instead.
+- **webpage** — Use "web page" (two words); where possible, avoid both by using "page".
+- **whether** — Distinct from "if"; use when presenting alternatives/choices.
+- **white space** — Use "whitespace" instead.
+- **whitelist** — Don't use; use "allowlist", "denylist"/"blocklist" (opposite), or "safelist" depending on context.
+- **WiFi, wifi** — Use "Wi-Fi"; prefer "wireless" when possible.
+- **wildcard** — One word, not "wild card".
+- **with** — Don't use to express ownership (e.g. "a handset with 2 GB of RAM"); use "that has" instead.
+- **World Wide Web** — Don't use; use "web".
+- (X: source page could not be reliably retrieved for this letter; verify at https://developers.google.com/style/word-list)
+- (Y: source page could not be reliably retrieved for this letter; verify at https://developers.google.com/style/word-list)
+- **zippy** — Don't use for expander arrows, unless referring to the Zippy widget in Closure.
+
+## Product names
+Source: https://developers.google.com/style/product-names
+
+- **Capitalization**: Use title case for Google product names, capitalizing each word except prepositions/articles — but match the UI label exactly when referencing a specific UI element. Example: "The Cloud Scheduler job publishes a message to a Pub/Sub topic."
+- **Lowercase official names**: If a product's official name starts with a lowercase letter (e.g. macOS), preserve that casing, including at the start of a sentence where possible. Example: "You can use macOS to run the app."
+- **Feature names**: Generally lowercase unless officially capitalized or matching a UI label; check existing documentation for precedent when unsure.
+- **Full names**: Use the full trademarked product name; don't abbreviate, except when matching a UI label.
+- **Articles**:
+  - Don't use "the" before most product names: "Using Cloud Datastore with Cloud Dataproc."
+  - Do use "the" before tool and API names: "The Transcoder API."
+  - Use indefinite articles as needed: "An Anthos Service Mesh environment."
+- **Don't verb product names**: Avoid using product or feature names as verbs.
+- **Referring to multiple products**: Use "service" (or similar generic term) when referring to multiple Google products collectively, unless that would create ambiguity — in which case name the products explicitly.
+
+## Text-formatting summary
+Source: https://developers.google.com/style/text-formatting
+
+- **Bold**: Use only for UI elements (e.g. button/menu labels) and for run-in headings, including at the start of notices.
+- **Italic**: Use for introducing/defining new terms, semantic emphasis, titles of full-length works (books, movies, web series), mathematical variables (e.g. *x* + *y*), and version-number variables (e.g. version 1.4.*x*).
+- **Underline**: Reserve underlining for link text only.
+- **Code font**: Use for filenames, class names, method names, HTTP status codes, console output, placeholders, and inline code or code blocks.
+- **Capitalization**: Use American English conventions; use sentence case in all headings, titles, and navigation; use all-capitals for placeholders where that's the convention.
+- **Quotation marks**: Follow American English punctuation conventions; use for titles of shorter works (articles, episodes); place punctuation appropriately relative to link text.
+- **Avoid**: Overriding font styles inline, and using an ampersand (&) as a conjunction in running text (it's OK in UI element names).
