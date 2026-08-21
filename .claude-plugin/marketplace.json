@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "google-doc-style",
+  "description": "Google's Developer Documentation Style Guide for developer-facing prose.",
+  "owner": {
+    "name": "Samy Kacimi"
+  },
+  "plugins": [
+    {
+      "name": "google-doc-style",
+      "description": "Apply Google's developer documentation style to commit messages, PRs, error strings, comments, and docs.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

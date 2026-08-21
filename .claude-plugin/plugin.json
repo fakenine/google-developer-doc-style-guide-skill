@@ -1,0 +1,8 @@
+{
+  "name": "google-doc-style",
+  "version": "1.0.0",
+  "description": "Google's Developer Documentation Style Guide as a skill, with an opt-in always-on mode for every piece of prose Claude writes.",
+  "author": {
+    "name": "Samy Kacimi"
+  }
+}
