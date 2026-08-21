@@ -7,7 +7,7 @@ The skill applies to any prose a developer reads: commit messages, PR descriptio
 ## Install
 
 ```
-/plugin marketplace add /path/to/developer-doc-style-guide
+/plugin marketplace add fakenine/google-developer-doc-style-guide-skill
 /plugin install google-doc-style
 ```
 
